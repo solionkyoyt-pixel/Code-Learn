@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Aprenda JavaScript do zero: variáveis, funções, eventos, condições, arrays e objetos, com exemplos práticos." name="description"/>
+  <link href="../css/comum.css" rel="stylesheet"/>
+  <link href="../Paginas-css/pagina.css" rel="stylesheet"/>
+  <script defer="" src="../js/icones.js">
+  </script>
+  <title>
+   Guia de JS | Code Learn
+  </title>
+ </head>
+ <body data-tema="js">
+  <header class="barra-superior">
+   <div class="grupo-esquerdo-barra-superior">
+	<a class="marca-barra-superior" href="../index.html">
+	 CODE LEARN
+	</a>
+	<div class="titulo-guia-barra-superior">
+	 <img alt="" src="../Imagens/js.png"/>
+	 <h1>
+	  Guia de JS
+	 </h1>
+	</div>
+   </div>
+   <a aria-label="Abrir menu-lateral" class="botao-menu-lateral" href="#menu-lateral">
+	<span>
+	</span>
+	<span>
+	</span>
+	<span>
+	</span>
+   </a>
+  </header>
+  <aside aria-label="Menu de Guia de JS" class="gaveta" id="menu-lateral">
+   <div class="gaveta-topo">
+	<img alt="" src="../Imagens/js.png"/>
+	<strong>
+	 Guia de JS
+	</strong>
+	<a aria-label="Fechar menu-lateral" class="gaveta-fechar" href="#fechar">
+	 <i data-ic="x">
+	 </i>
+	</a>
+   </div>
+   <nav class="gaveta-nav">
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Aulas por assunto
+	 </p>
+	 <a class="gaveta-item" href="#introducao">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   O que é JS
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#variaveis">
+	  <i data-ic="variable">
+	  </i>
+	  <span>
+	   Variáveis
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#funcoes">
+	  <i data-ic="func">
+	  </i>
+	  <span>
+	   Funções
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#eventos">
+	  <i data-ic="zap">
+	  </i>
+	  <span>
+	   Eventos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#condicoes">
+	  <i data-ic="branch">
+	  </i>
+	  <span>
+	   Condições
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#arrays">
+	  <i data-ic="list">
+	  </i>
+	  <span>
+	   Arrays e objetos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#fontes">
+	  <i data-ic="library">
+	  </i>
+	  <span>
+	   Fontes
+	  </span>
+	 </a>
+	</div>
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Navegar
+	 </p>
+	 <a class="gaveta-item" href="../index.html">
+	  <i data-ic="home">
+	  </i>
+	  <span>
+	   Início
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Html.html">
+	  <i data-ic="code">
+	  </i>
+	  <span>
+	   Guia de HTML
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Centro-css.html">
+	  <i data-ic="palette">
+	  </i>
+	  <span>
+	   Guia de CSS
+	  </span>
+	 </a>
+	</div>
+   </nav>
+  </aside>
+  <a aria-label="Fechar menu-lateral" class="gaveta-fundo" href="#fechar" tabindex="-1">
+  </a>
+  <aside class="barra-lateral">
+   <div id="topo-da-pagina">
+	<h1>
+	 Guia de JS
+	</h1>
+	<img alt="Logo do JavaScript" src="../Imagens/js.png"/>
+	<a href="../index.html">
+	 <i data-ic="home">
+	 </i>
+	 Início
+	</a>
+   </div>
+   <nav aria-label="Tópicos de JavaScript" id="navegacao-aulas">
+	<a class="link-navegacao-aula" href="#introducao">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  O que é JS
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#variaveis">
+	 <i class="icone-navegacao-aula" data-ic="variable">
+	 </i>
+	 <span>
+	  Variáveis
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#funcoes">
+	 <i class="icone-navegacao-aula" data-ic="func">
+	 </i>
+	 <span>
+	  Funções
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#eventos">
+	 <i class="icone-navegacao-aula" data-ic="zap">
+	 </i>
+	 <span>
+	  Eventos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#condicoes">
+	 <i class="icone-navegacao-aula" data-ic="branch">
+	 </i>
+	 <span>
+	  Condições
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#arrays">
+	 <i class="icone-navegacao-aula" data-ic="list">
+	 </i>
+	 <span>
+	  Arrays e objetos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#fontes">
+	 <i class="icone-navegacao-aula" data-ic="library">
+	 </i>
+	 <span>
+	  Fontes
+	 </span>
+	</a>
+   </nav>
+  </aside>
+  <div class="conteudo-principal">
+   <conteudo-principal>
+	<section class="trilha-cabecalho">
+	 <p class="trilha-kicker">
+	  TRILHA DE APRENDIZADO
+	 </p>
+	 <h2>
+	  Aulas de JavaScript
+	 </h2>
+	 <p>
+	  Escolha uma pagina-aula para estudar. Cada conteúdo tem sua própria página, com explicações, listas e exemplos.
+	 </p>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="introducao">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="book">
+	   </i>
+	   O que é JavaScript?
+	  </h2>
+	  <p>
+	   JavaScript é a linguagem de programação da web. O HTML monta a estrutura e o CSS cuida da aparência, mas nenhum dos dois toma decisões: quem faz isso é o JavaScript. Ele lê dados, compara valores, repete tarefas e reage ao que o usuário faz, secao-como-funciona clicar, digitar ou enviar um formulário.
+	  </p>
+	  <p>
+	   É por causa dele que um menu-lateral abre e fecha, um carrinho soma os produtos, um formulário avisa que o e-mail está errado e um jogo responde ao teclado. Sem JavaScript, uma página é só um cartaz: bonito, mas parado.
+	  </p>
+	  <p>
+	   Hoje a linguagem também roda fora do navegador, em servidores, aplicativos e até em robôs, o que a torna uma das mais usadas do mundo. E o melhor: para começar, você só precisa de um navegador e de um editor de texto.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/onde-o-codigo-fica.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Onde o código fica
+	   </h3>
+	   <p>
+		Existem duas formas de usar JavaScript em uma página. A primeira é escrever direto no HTML, dentro da tag &lt;script&gt; :
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/primeiros-comandos.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Primeiros comandos
+	   </h3>
+	   <p>
+		Para abrir o console, clique com o botão direito na página, escolha "Inspecionar" e vá até a aba "Console".
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="variaveis">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="variable">
+	   </i>
+	   Variáveis
+	  </h2>
+	  <p>
+	   Uma variável é um espaço com nome onde você guarda um valor. Pense em uma caixa etiquetada: você escreve "idade" na etiqueta e coloca um número dentro. Depois, pode ler o que está lá ou trocar por outro valor.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/tipos-de-valores.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Tipos de valores
+	   </h3>
+	   <p>
+		Cada valor tem um tipo, e o tipo define o que você pode fazer com ele:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/juntando-textos.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Juntando textos
+	   </h3>
+	   <p>
+		Para montar frases com variáveis, use o sinal de mais ou um template literal, que fica entre crases:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="funcoes">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="func">
+	   </i>
+	   Funções
+	  </h2>
+	  <p>
+	   Uma função é um bloco de código com nome, feito para ser usado várias vezes. Em vez de repetir as mesmas linhas em cinco lugares, você escreve uma vez e chama a função quando precisar.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/funcao-com-calculo.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Função com cálculo
+	   </h3>
+	   <p>
+		Estude os conceitos e pratique com os exemplos desta pagina-aula.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/arrow-functions.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Arrow functions
+	   </h3>
+	   <p>
+		Existe uma forma mais curta de escrever funções, usando a seta =&gt; :
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="eventos">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="zap">
+	   </i>
+	   Eventos
+	  </h2>
+	  <p>
+	   Eventos são acontecimentos na página: um clique, uma tecla, o envio de um formulário, o fim do carregamento. O JavaScript consegue "escutar" esses acontecimentos e executar uma função quando eles acontecem.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/escutando-um-clique.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Escutando um clique
+	   </h3>
+	   <p>
+		querySelector: busca um elemento da página usando um seletor de CSS.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/alterando-a-pagina.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Alterando a página
+	   </h3>
+	   <p>
+		Com o elemento em mãos, você pode mudar o texto, o estilo e as classes dele:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/outros-eventos-comuns.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Outros eventos comuns
+	   </h3>
+	   <p>
+		input: acontece a cada tecla digitada em um campo.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="condicoes">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="branch">
+	   </i>
+	   Condições
+	  </h2>
+	  <p>
+	   Condições permitem que o programa escolha um caminho. O código pergunta "isto é verdadeiro?" e executa um bloco ou outro, de acordo com a resposta.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/varias-possibilidades.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Várias possibilidades
+	   </h3>
+	   <p>
+		Estude os conceitos e pratique com os exemplos desta pagina-aula.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/operadores-de-comparacao.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Operadores de comparação
+	   </h3>
+	   <p>
+		Use === em vez de == : o primeiro compara valor e tipo, o segundo tenta converter os tipos e pode dar resultados estranhos.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/combinando-condicoes.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Combinando condições
+	   </h3>
+	   <p>
+		&amp;&amp;: só é verdadeiro se as duas condições forem verdadeiras.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="arrays">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="list">
+	   </i>
+	   Arrays e objetos
+	  </h2>
+	  <p>
+	   Até aqui você guardou um valor por variável. Mas um site costuma lidar com muitos dados ao mesmo tempo, e para isso existem duas estruturas: o array, que é uma lista-conteudo-aula, e o objeto, que é uma ficha com campos nomeados.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="JavaScript-aulas/arrays.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Arrays
+	   </h3>
+	   <p>
+		Índice: a posição do item, que começa em zero.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/objetos.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Objetos
+	   </h3>
+	   <p>
+		O objeto guarda pares de chave e valor. Você acessa um valor pelo nome da chave, com ponto ou com colchetes, e pode alterar o valor quando precisar.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="JavaScript-aulas/lista-de-objetos.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Lista de objetos
+	   </h3>
+	   <p>
+		Essa combinação é a base de quase todo site: uma lista-conteudo-aula de itens, cada um com seus campos, percorrida e mostrada na tela.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico" id="fontes">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="library">
+	   </i>
+	   Fontes
+	  </h2>
+	  <p>
+	   Para continuar estudando JavaScript, estas são as referências oficiais e gratuitas:
+	  </p>
+	  <ul class="lista-conteudo-aula">
+	   <li>
+		<strong>
+		 MDN Web Docs:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" rel="noopener noreferrer" target="_blank">
+		 developer.mozilla.org/pt-BR/docs/Web/JavaScript
+		</a>
+		, o guia mais completo, em português.
+	   </li>
+	   <li>
+		<strong>
+		 Referência da linguagem:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference" rel="noopener noreferrer" target="_blank">
+		 todos os comandos e objetos do JavaScript
+		</a>
+		.
+	   </li>
+	   <li>
+		<strong>
+		 JavaScript.info:
+		</strong>
+		<a href="https://javascript.info/" rel="noopener noreferrer" target="_blank">
+		 javascript.info
+		</a>
+		, um curso moderno e detalhado, do básico ao avançado.
+	   </li>
+	   <li>
+		<strong>
+		 Especificação oficial:
+		</strong>
+		<a href="https://tc39.es/ecma262/" rel="noopener noreferrer" target="_blank">
+		 tc39.es/ecma262
+		</a>
+		, o padrão ECMAScript.
+	   </li>
+	   <li>
+		<strong>
+		 Curso gratuito:
+		</strong>
+		<a href="https://www.freecodecamp.org/portuguese/" rel="noopener noreferrer" target="_blank">
+		 freeCodeCamp em português
+		</a>
+		.
+	   </li>
+	   <li>
+		<strong>
+		 Compatibilidade:
+		</strong>
+		<a href="https://caniuse.com/" rel="noopener noreferrer" target="_blank">
+		 caniuse.com
+		</a>
+		, para ver o que cada navegador já suporta.
+	   </li>
+	  </ul>
+	 </div>
+	</section>
+   </conteudo-principal>
+   <footer class="rodape">
+	<div class="rodape-in">
+	 <a class="rodape-marca" href="../index.html">
+	  CODE LEARN
+	 </a>
+	 <p class="rodape-lema">
+	  Feito por dois devs, para quem está começando
+	 </p>
+	 <div class="creditos">
+	  <a aria-label="GitHub de Kaleb, Flawersz" class="credito credito-github credito-kaleb" href="https://github.com/Flawersz" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Flawersz
+	   </span>
+	  </a>
+	  <a aria-label="GitHub de Sol4on" class="credito credito-github credito-sol4on" href="https://github.com/Solionkyoyt-pixel" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Sol4on
+	   </span>
+	  </a>
+	 </div>
+	 <p class="rodape-copy">
+	  © 2026 Code Learn
+	 </p>
+	</div>
+   </footer>
+  </div>
+ </body>
+</html>

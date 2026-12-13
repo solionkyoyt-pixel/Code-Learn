@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Aprenda CSS do zero: sintaxe, seletores, box model, cascata e flexbox, com exemplos práticos." name="description"/>
+  <link href="../css/comum.css" rel="stylesheet"/>
+  <link href="../Paginas-css/pagina.css" rel="stylesheet"/>
+  <script defer="" src="../js/icones.js">
+  </script>
+  <title>
+   Guia de CSS | Code Learn
+  </title>
+ </head>
+ <body data-tema="css">
+  <header class="barra-superior">
+   <div class="grupo-esquerdo-barra-superior">
+	<a class="marca-barra-superior" href="../index.html">
+	 CODE LEARN
+	</a>
+	<div class="titulo-guia-barra-superior">
+	 <img alt="" src="../Imagens/Css.png"/>
+	 <h1>
+	  Guia de CSS
+	 </h1>
+	</div>
+   </div>
+   <a aria-label="Abrir menu-lateral" class="botao-menu-lateral" href="#menu-lateral">
+	<span>
+	</span>
+	<span>
+	</span>
+	<span>
+	</span>
+   </a>
+  </header>
+  <aside aria-label="Menu de Guia de CSS" class="gaveta" id="menu-lateral">
+   <div class="gaveta-topo">
+	<img alt="" src="../Imagens/Css.png"/>
+	<strong>
+	 Guia de CSS
+	</strong>
+	<a aria-label="Fechar menu-lateral" class="gaveta-fechar" href="#fechar">
+	 <i data-ic="x">
+	 </i>
+	</a>
+   </div>
+   <nav class="gaveta-nav">
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Aulas por assunto
+	 </p>
+	 <a class="gaveta-item" href="#seletores">
+	  <i data-ic="braces">
+	  </i>
+	  <span>
+	   Sintaxe/Seletores
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#box-model">
+	  <i data-ic="box">
+	  </i>
+	  <span>
+	   Box Model
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#cascata">
+	  <i data-ic="layers">
+	  </i>
+	  <span>
+	   Cascata
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#flexbox">
+	  <i data-ic="columns">
+	  </i>
+	  <span>
+	   Flexbox
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#fontes">
+	  <i data-ic="library">
+	  </i>
+	  <span>
+	   Fontes
+	  </span>
+	 </a>
+	</div>
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Navegar
+	 </p>
+	 <a class="gaveta-item" href="../index.html">
+	  <i data-ic="home">
+	  </i>
+	  <span>
+	   Início
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Html.html">
+	  <i data-ic="code">
+	  </i>
+	  <span>
+	   Guia de HTML
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Js.html">
+	  <i data-ic="zap">
+	  </i>
+	  <span>
+	   Guia de JavaScript
+	  </span>
+	 </a>
+	</div>
+   </nav>
+  </aside>
+  <a aria-label="Fechar menu-lateral" class="gaveta-fundo" href="#fechar" tabindex="-1">
+  </a>
+  <aside class="barra-lateral">
+   <div id="topo-da-pagina">
+	<h1>
+	 Guia de CSS
+	</h1>
+	<img alt="Logo do CSS" src="../Imagens/Css.png"/>
+	<a href="../index.html">
+	 <i data-ic="home">
+	 </i>
+	 Início
+	</a>
+   </div>
+   <nav aria-label="Tópicos de CSS" id="navegacao-aulas">
+	<a class="link-navegacao-aula" href="#seletores">
+	 <i class="icone-navegacao-aula" data-ic="braces">
+	 </i>
+	 <span>
+	  Sintaxe/Seletores
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#box-model">
+	 <i class="icone-navegacao-aula" data-ic="box">
+	 </i>
+	 <span>
+	  Box Model
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#cascata">
+	 <i class="icone-navegacao-aula" data-ic="layers">
+	 </i>
+	 <span>
+	  Cascata
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#flexbox">
+	 <i class="icone-navegacao-aula" data-ic="columns">
+	 </i>
+	 <span>
+	  Flexbox
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#fontes">
+	 <i class="icone-navegacao-aula" data-ic="library">
+	 </i>
+	 <span>
+	  Fontes
+	 </span>
+	</a>
+   </nav>
+  </aside>
+  <div class="conteudo-principal">
+   <conteudo-principal>
+	<section class="trilha-cabecalho">
+	 <p class="trilha-kicker">
+	  TRILHA DE APRENDIZADO
+	 </p>
+	 <h2>
+	  Aulas de CSS
+	 </h2>
+	 <p>
+	  Escolha uma pagina-aula para estudar. Cada conteúdo tem sua própria página, com explicações, listas e exemplos.
+	 </p>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="seletores">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="braces">
+	   </i>
+	   Sintaxe/Seletores
+	  </h2>
+	  <p>
+	   CSS significa
+	   <strong>
+		Cascading Style Sheets
+	   </strong>
+	   , ou Folhas de Estilo em Cascata. É a linguagem que define a aparência de uma página HTML: cores, fontes, tamanhos, espaçamentos, bordas, sombras e o posicionamento de cada elemento.
+	  </p>
+	  <p>
+	   Sem o CSS, toda página seria texto preto em fundo branco, um embaixo do outro. É ele que transforma a estrutura em um layout bonito e legível, e é ele também que faz o site se adaptar ao celular.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="CSS-aulas/estrutura-do-css.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Estrutura do CSS
+	   </h3>
+	   <p>
+		Uma regra CSS é composta por um seletor e um
+												bloco de declarações. Cada declaração possui
+												uma propriedade e um valor.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="CSS-aulas/seletores.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Seletores
+	   </h3>
+	   <p>
+		Os seletores permitem identificar quais elementos HTML receberão determinada estilização. Os principais são:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="CSS-aulas/exemplo-com-classes.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Exemplo com classes
+	   </h3>
+	   <p>
+		No HTML, basta usar o atributo class para aplicar a regra: &lt;a class="botao-principal"&gt;Clique&lt;/a&gt; . Vários elementos podem compartilhar a mesma classe,…
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="box-model">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="box">
+	   </i>
+	   Box Model
+	  </h2>
+	  <p>
+	   O Box Model é um conceito fundamental no CSS que descreve secao-como-funciona os elementos HTML são representados visualmente na página. Cada elemento é considerado uma caixa retangular composta por quatro partes: conteúdo, padding (preenchimento), border (borda) e margin (margem).
+	  </p>
+	  <p>
+	   Entender isso resolve a maior parte dos problemas de espaçamento: quando um bloco "não encosta" no outro ou quando o texto fica colado na borda, quase sempre a resposta está em uma dessas quatro camadas.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="CSS-aulas/componentes.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Componentes
+	   </h3>
+	   <p>
+		O modelo é dividido em quatro componentes principais, de dentro para fora:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="CSS-aulas/exemplo-pratico.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Exemplo prático
+	   </h3>
+	   <p>
+		Com box-sizing: border-box , a largura de 300px já inclui o padding e a borda, o que evita que a caixa fique maior do que o planejado. É por isso…
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="cascata">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="layers">
+	   </i>
+	   Cascata
+	  </h2>
+	  <p>
+	   A cascata é um princípio central do CSS que determina secao-como-funciona os estilos são aplicados aos elementos HTML. Quando múltiplas regras de estilo se aplicam a um mesmo elemento, a cascata define a ordem de prioridade para determinar qual estilo será aplicado.
+	  </p>
+	  <p>
+	   O nome "em cascata" vem justamente disso: as regras descem pela folha de estilo e a última que vence é escolhida por critérios bem definidos, não por acaso.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="CSS-aulas/fatores-da-cascata.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Fatores da cascata
+	   </h3>
+	   <p>
+		Sua definição considera três fatores principais:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="CSS-aulas/quem-vence-na-pratica.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Quem vence na prática
+	   </h3>
+	   <p>
+		Se um parágrafo tiver class="texto" e id="principal" , a cor final será a do ID, porque ele tem a maior especificidade. Se duas regras empatarem,…
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="flexbox">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="columns">
+	   </i>
+	   Flexbox
+	  </h2>
+	  <p>
+	   O Flexbox (Flexible Box Layout) é um modelo de layout do CSS que facilita a criação de layouts flexíveis e responsivos. Ele permite que os elementos dentro de um contêiner sejam distribuídos e alinhados de maneira eficiente, mesmo quando o tamanho dos elementos é desconhecido ou dinâmico.
+	  </p>
+	  <p>
+	   Ele trabalha com dois eixos: o principal, na direção definida pelo
+	   <code>
+		flex-direction
+	   </code>
+	   , e o transversal, perpendicular a ele. Alinhar no eixo principal é trabalho do
+	   <code>
+		justify-content
+	   </code>
+	   ; no transversal, do
+	   <code>
+		align-items
+	   </code>
+	   .
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="CSS-aulas/principais-propriedades.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Principais propriedades
+	   </h3>
+	   <p>
+		Display: ativa o modelo Flexbox com display: flex .
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="CSS-aulas/exemplo-de-menu.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Exemplo de menu-lateral
+	   </h3>
+	   <p>
+		Esse bloco já resolve um menu-lateral completo: os itens ficam lado a lado, distribuídos com espaço entre eles, centralizados na vertical e quebram para a…
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico" id="fontes">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="library">
+	   </i>
+	   Fontes
+	  </h2>
+	  <p>
+	   Para se aprofundar em CSS, estas são as referências oficiais e gratuitas:
+	  </p>
+	  <ul class="lista-conteudo-aula">
+	   <li>
+		<strong>
+		 MDN Web Docs:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" rel="noopener noreferrer" target="_blank">
+		 developer.mozilla.org/pt-BR/docs/Web/CSS
+		</a>
+		, o guia mais completo, em português.
+	   </li>
+	   <li>
+		<strong>
+		 Referência de propriedades:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference" rel="noopener noreferrer" target="_blank">
+		 lista-conteudo-aula de todas as propriedades CSS
+		</a>
+		.
+	   </li>
+	   <li>
+		<strong>
+		 Guia de Flexbox:
+		</strong>
+		<a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" rel="noopener noreferrer" target="_blank">
+		 css-tricks.com
+		</a>
+		, com exemplos visuais.
+	   </li>
+	   <li>
+		<strong>
+		 W3C:
+		</strong>
+		<a href="https://www.w3.org/Style/CSS/" rel="noopener noreferrer" target="_blank">
+		 w3.org/Style/CSS
+		</a>
+		, os padrões da linguagem.
+	   </li>
+	   <li>
+		<strong>
+		 Curso gratuito:
+		</strong>
+		<a href="https://www.freecodecamp.org/portuguese/" rel="noopener noreferrer" target="_blank">
+		 freeCodeCamp em português
+		</a>
+		.
+	   </li>
+	  </ul>
+	 </div>
+	</section>
+   </conteudo-principal>
+   <footer class="rodape">
+	<div class="rodape-in">
+	 <a class="rodape-marca" href="../index.html">
+	  CODE LEARN
+	 </a>
+	 <p class="rodape-lema">
+	  Feito por dois devs, para quem está começando
+	 </p>
+	 <div class="creditos">
+	  <a aria-label="GitHub de Kaleb, Flawersz" class="credito credito-github credito-kaleb" href="https://github.com/Flawersz" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Flawersz
+	   </span>
+	  </a>
+	  <a aria-label="GitHub de Sol4on" class="credito credito-github credito-sol4on" href="https://github.com/Solionkyoyt-pixel" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Sol4on
+	   </span>
+	  </a>
+	 </div>
+	 <p class="rodape-copy">
+	  © 2026 Code Learn
+	 </p>
+	</div>
+   </footer>
+  </div>
+ </body>
+</html>

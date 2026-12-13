@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Aprenda HTML do zero: estrutura, tags, textos, imagens, links e formulários, com exemplos práticos." name="description"/>
+  <link href="../css/comum.css" rel="stylesheet"/>
+  <link href="../Paginas-css/pagina.css" rel="stylesheet"/>
+  <script defer="" src="../js/icones.js">
+  </script>
+  <title>
+   Guia de HTML | Code Learn
+  </title>
+ </head>
+ <body data-tema="html">
+  <header class="barra-superior">
+   <div class="grupo-esquerdo-barra-superior">
+	<a class="marca-barra-superior" href="../index.html">
+	 CODE LEARN
+	</a>
+	<div class="titulo-guia-barra-superior">
+	 <img alt="" src="../Imagens/html.png"/>
+	 <h1>
+	  Guia de HTML
+	 </h1>
+	</div>
+   </div>
+   <a aria-label="Abrir menu-lateral" class="botao-menu-lateral" href="#menu-lateral">
+	<span>
+	</span>
+	<span>
+	</span>
+	<span>
+	</span>
+   </a>
+  </header>
+  <aside aria-label="Menu de Guia de HTML" class="gaveta" id="menu-lateral">
+   <div class="gaveta-topo">
+	<img alt="" src="../Imagens/html.png"/>
+	<strong>
+	 Guia de HTML
+	</strong>
+	<a aria-label="Fechar menu-lateral" class="gaveta-fechar" href="#fechar">
+	 <i data-ic="x">
+	 </i>
+	</a>
+   </div>
+   <nav class="gaveta-nav">
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Aulas por assunto
+	 </p>
+	 <a class="gaveta-item" href="#introducao">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   O que é HTML
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#tags">
+	  <i data-ic="tag">
+	  </i>
+	  <span>
+	   Tags e elementos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#textos">
+	  <i data-ic="type">
+	  </i>
+	  <span>
+	   Títulos e parágrafos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#imagens-links">
+	  <i data-ic="image">
+	  </i>
+	  <span>
+	   Imagens e links
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#formularios">
+	  <i data-ic="form">
+	  </i>
+	  <span>
+	   Formulários
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="#fontes">
+	  <i data-ic="library">
+	  </i>
+	  <span>
+	   Fontes
+	  </span>
+	 </a>
+	</div>
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Navegar
+	 </p>
+	 <a class="gaveta-item" href="../index.html">
+	  <i data-ic="home">
+	  </i>
+	  <span>
+	   Início
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Centro-css.html">
+	  <i data-ic="palette">
+	  </i>
+	  <span>
+	   Guia de CSS
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="Js.html">
+	  <i data-ic="zap">
+	  </i>
+	  <span>
+	   Guia de JavaScript
+	  </span>
+	 </a>
+	</div>
+   </nav>
+  </aside>
+  <a aria-label="Fechar menu-lateral" class="gaveta-fundo" href="#fechar" tabindex="-1">
+  </a>
+  <aside class="barra-lateral">
+   <div id="topo-da-pagina">
+	<h1>
+	 Guia de HTML
+	</h1>
+	<img alt="Logo do HTML" src="../Imagens/html.png"/>
+	<a href="../index.html">
+	 <i data-ic="home">
+	 </i>
+	 Início
+	</a>
+   </div>
+   <nav aria-label="Tópicos de HTML" id="navegacao-aulas">
+	<a class="link-navegacao-aula" href="#introducao">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  O que é HTML
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#tags">
+	 <i class="icone-navegacao-aula" data-ic="tag">
+	 </i>
+	 <span>
+	  Tags e elementos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#textos">
+	 <i class="icone-navegacao-aula" data-ic="type">
+	 </i>
+	 <span>
+	  Títulos e parágrafos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#imagens-links">
+	 <i class="icone-navegacao-aula" data-ic="image">
+	 </i>
+	 <span>
+	  Imagens e links
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#formularios">
+	 <i class="icone-navegacao-aula" data-ic="form">
+	 </i>
+	 <span>
+	  Formulários
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="#fontes">
+	 <i class="icone-navegacao-aula" data-ic="library">
+	 </i>
+	 <span>
+	  Fontes
+	 </span>
+	</a>
+   </nav>
+  </aside>
+  <div class="conteudo-principal">
+   <conteudo-principal>
+	<section class="trilha-cabecalho">
+	 <p class="trilha-kicker">
+	  TRILHA DE APRENDIZADO
+	 </p>
+	 <h2>
+	  Aulas de HTML
+	 </h2>
+	 <p>
+	  Escolha uma pagina-aula para estudar. Cada conteúdo tem sua própria página, com explicações, listas e exemplos.
+	 </p>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="introducao">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="book">
+	   </i>
+	   O que é HTML?
+	  </h2>
+	  <p>
+	   HTML significa
+	   <strong>
+		HyperText Markup Language
+	   </strong>
+	   , ou Linguagem de Marcação de Hipertexto. Apesar do nome, ela não é uma linguagem de programação: não tem lógica, contas ou decisões. Ela é uma linguagem de
+	   <strong>
+		marcação
+	   </strong>
+	   , ou seja, um jeito de dizer ao navegador o que cada pedaço do conteúdo é: aqui começa um título, aqui é um parágrafo, isto é uma imagem, aquilo é um link.
+	  </p>
+	  <p>
+	   Todo site que você abre no navegador tem HTML por baixo. Quando o navegador recebe um arquivo
+	   <code>
+		.html
+	   </code>
+	   , ele lê as tags de cima para baixo e monta a página na tela. O texto que você escreve dentro das tags aparece para o visitante; as tags em si não aparecem, elas só organizam o conteúdo.
+	  </p>
+	  <p>
+	   A linguagem foi criada por Tim Berners-Lee no início dos anos 90, junto com a própria web, e continua evoluindo até hoje. A versão atual é o
+	   <strong>
+		HTML5
+	   </strong>
+	   , que trouxe tags semânticas secao-como-funciona
+	   <code>
+		&lt;header&gt;
+	   </code>
+	   ,
+	   <code>
+		&lt;conteudo-principal&gt;
+	   </code>
+	   ,
+	   <code>
+		&lt;section&gt;
+	   </code>
+	   e
+	   <code>
+		&lt;footer&gt;
+	   </code>
+	   , além de suporte nativo a áudio, vídeo e formulários mais completos.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="HTML-aulas/para-que-o-html-serve.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Para que o HTML serve
+	   </h3>
+	   <p>
+		Estruturar o conteúdo: dividir a página em cabeçalho, menu-lateral, conteúdo e rodapé.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/estrutura-basica.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Estrutura básica
+	   </h3>
+	   <p>
+		Todo documento HTML começa com a mesma base. Entenda divisor-card-linguagem por divisor-card-linguagem:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/um-exemplo-maior.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Um exemplo maior
+	   </h3>
+	   <p>
+		Juntando as peças, uma página simples com cabeçalho, conteúdo e rodapé fica assim:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="tags">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="tag">
+	   </i>
+	   Tags e elementos
+	  </h2>
+	  <p>
+	   As tags são as instruções do HTML. Elas ficam entre os sinais de menor e maior, secao-como-funciona
+	   <code>
+		&lt;p&gt;
+	   </code>
+	   , e quase sempre vêm em pares: uma de abertura e uma de fechamento, com uma barra antes do nome.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="HTML-aulas/partes-de-um-elemento.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Partes de um elemento
+	   </h3>
+	   <p>
+		Um elemento completo, com atributo, se parece com isto:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/elementos-aninhados.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Elementos aninhados
+	   </h3>
+	   <p>
+		Um elemento pode ficar dentro de outro, formando uma árvore. É assim que uma página inteira é construída:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/elementos-vazios.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Elementos vazios
+	   </h3>
+	   <p>
+		Algumas tags não têm conteúdo e por isso não precisam de fechamento:
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="textos">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="type">
+	   </i>
+	   Títulos e parágrafos
+	  </h2>
+	  <p>
+	   Textos são a maior parte de qualquer página. O HTML oferece tags específicas para cada tipo de texto, e usar a tag certa ajuda o navegador, os buscadores e os leitores de tela a entenderem o conteúdo.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="HTML-aulas/titulos.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Títulos
+	   </h3>
+	   <p>
+		Existem seis níveis de título, do mais importante ao menos importante. O &lt;h1&gt; deve ser usado uma vez por página, secao-como-funciona o título principal, e os…
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/paragrafos-e-enfases.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Parágrafos e ênfases
+	   </h3>
+	   <p>
+		&lt;p&gt;: cria um parágrafo, com espaço antes e depois.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/listas.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 03
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Listas
+	   </h3>
+	   <p>
+		&lt;ul&gt; cria uma lista-conteudo-aula com marcadores e &lt;ol&gt; cria uma lista-conteudo-aula numerada. Em ambas, cada item vai dentro de um &lt;li&gt; .
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="imagens-links">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="image">
+	   </i>
+	   Imagens e links
+	  </h2>
+	  <p>
+	   Imagens deixam a página mais interessante e links conectam a sua página ao resto da web. As duas tags usam atributos para funcionar.
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="HTML-aulas/imagens.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Imagens
+	   </h3>
+	   <p>
+		src: indica o caminho da imagem, que pode ser um arquivo local ou um endereço na internet.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/links.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Links
+	   </h3>
+	   <p>
+		href: indica o destino do link.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico grade-topicos-aulas" id="formularios">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="form">
+	   </i>
+	   Formulários
+	  </h2>
+	  <p>
+	   Formulários são a forma de receber informações do visitante: nome, e-mail, senha, uma mensagem. Cada campo é criado com uma tag diferente, e o conjunto fica dentro de
+	   <code>
+		&lt;form&gt;
+	   </code>
+	   .
+	  </p>
+	 </div>
+	 <div class="grade-cards-aulas">
+	  <a class="card-aula" href="HTML-aulas/um-formulario-completo.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 01
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Um formulário completo
+	   </h3>
+	   <p>
+		form: agrupa os campos e define para onde os dados vão.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	  <a class="card-aula" href="HTML-aulas/tipos-de-input-mais-usados.html">
+	   <div class="cabecalho-card-aula">
+		<span class="numero-card-aula">
+		 02
+		</span>
+		<span class="categoria-card-aula">
+		 AULA
+		</span>
+	   </div>
+	   <h3>
+		Tipos de input mais usados
+	   </h3>
+	   <p>
+		Estude os conceitos e pratique com os exemplos desta pagina-aula.
+	   </p>
+	   <span class="link-card-aula">
+		Estudar pagina-aula →
+	   </span>
+	  </a>
+	 </div>
+	</section>
+	<section class="secao-topico" id="fontes">
+	 <div class="introducao-topico">
+	  <h2 class="titulo-topico">
+	   <i class="icone-topico" data-ic="library">
+	   </i>
+	   Fontes
+	  </h2>
+	  <p>
+	   Para ir além deste guia, estas são as referências oficiais e gratuitas sobre HTML:
+	  </p>
+	  <ul class="lista-conteudo-aula">
+	   <li>
+		<strong>
+		 MDN Web Docs:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" rel="noopener noreferrer" target="_blank">
+		 developer.mozilla.org/pt-BR/docs/Web/HTML
+		</a>
+		, o guia mais completo, em português.
+	   </li>
+	   <li>
+		<strong>
+		 Referência de elementos:
+		</strong>
+		<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element" rel="noopener noreferrer" target="_blank">
+		 lista-conteudo-aula de todas as tags HTML
+		</a>
+		com exemplos.
+	   </li>
+	   <li>
+		<strong>
+		 WHATWG:
+		</strong>
+		<a href="https://html.spec.whatwg.org/" rel="noopener noreferrer" target="_blank">
+		 html.spec.whatwg.org
+		</a>
+		, a especificação oficial da linguagem.
+	   </li>
+	   <li>
+		<strong>
+		 W3C:
+		</strong>
+		<a href="https://www.w3.org/standards/webdesign/htmlcss" rel="noopener noreferrer" target="_blank">
+		 w3.org
+		</a>
+		, os padrões da web.
+	   </li>
+	   <li>
+		<strong>
+		 Curso gratuito:
+		</strong>
+		<a href="https://www.freecodecamp.org/portuguese/" rel="noopener noreferrer" target="_blank">
+		 freeCodeCamp em português
+		</a>
+		.
+	   </li>
+	  </ul>
+	 </div>
+	</section>
+   </conteudo-principal>
+   <footer class="rodape">
+	<div class="rodape-in">
+	 <a class="rodape-marca" href="../index.html">
+	  CODE LEARN
+	 </a>
+	 <p class="rodape-lema">
+	  Feito por dois devs, para quem está começando
+	 </p>
+	 <div class="creditos">
+	  <a aria-label="GitHub de Kaleb, Flawersz" class="credito credito-github credito-kaleb" href="https://github.com/Flawersz" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Flawersz
+	   </span>
+	  </a>
+	  <a aria-label="GitHub de Sol4on" class="credito credito-github credito-sol4on" href="https://github.com/Solionkyoyt-pixel" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Sol4on
+	   </span>
+	  </a>
+	 </div>
+	 <p class="rodape-copy">
+	  © 2026 Code Learn
+	 </p>
+	</div>
+   </footer>
+  </div>
+ </body>
+</html>

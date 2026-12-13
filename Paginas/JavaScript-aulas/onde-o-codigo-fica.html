@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Aula de JavaScript: Onde o código fica. Aprenda com explicações e exemplos práticos no Code Learn." name="description"/>
+  <link href="../../css/comum.css" rel="stylesheet"/>
+  <link href="../../Paginas-css/pagina.css" rel="stylesheet"/>
+  <script defer="" src="../../js/icones.js">
+  </script>
+  <title>
+   Onde o código fica | JavaScript | Code Learn
+  </title>
+ </head>
+ <body data-tema="js">
+  <header class="barra-superior">
+   <div class="grupo-esquerdo-barra-superior">
+	<a class="marca-barra-superior" href="../../index.html">
+	 CODE LEARN
+	</a>
+	<div class="titulo-guia-barra-superior">
+	 <img alt="" src="../../Imagens/js.png"/>
+	 <h1>
+	  JavaScript · Aula
+	 </h1>
+	</div>
+   </div>
+   <a aria-label="Abrir menu-lateral" class="botao-menu-lateral" href="#menu-lateral">
+	<span>
+	</span>
+	<span>
+	</span>
+	<span>
+	</span>
+   </a>
+  </header>
+  <aside aria-label="Menu de Guia de JS" class="gaveta" id="menu-lateral">
+   <div class="gaveta-topo">
+	<img alt="" src="../../Imagens/js.png"/>
+	<strong>
+	 Aulas de JavaScript
+	</strong>
+	<a aria-label="Fechar menu-lateral" class="gaveta-fechar" href="#fechar">
+	 <i data-ic="x">
+	 </i>
+	</a>
+   </div>
+   <nav class="gaveta-nav">
+	<div class="gaveta-grupo">
+	 <p class="gaveta-rotulo">
+	  Navegação
+	 </p>
+	 <a class="gaveta-item" href="../Js.html">
+	  <i data-ic="library">
+	  </i>
+	  <span>
+	   Todas as aulas
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="onde-o-codigo-fica.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Onde o código fica
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="primeiros-comandos.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Primeiros comandos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="tipos-de-valores.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Tipos de valores
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="juntando-textos.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Juntando textos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="funcao-com-calculo.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Função com cálculo
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="arrow-functions.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Arrow functions
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="escutando-um-clique.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Escutando um clique
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="alterando-a-pagina.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Alterando a página
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="outros-eventos-comuns.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Outros eventos comuns
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="varias-possibilidades.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Várias possibilidades
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="operadores-de-comparacao.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Operadores de comparação
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="combinando-condicoes.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Combinando condições
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="arrays.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Arrays
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="objetos.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Objetos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="lista-de-objetos.html">
+	  <i data-ic="book">
+	  </i>
+	  <span>
+	   Lista de objetos
+	  </span>
+	 </a>
+	 <a class="gaveta-item" href="../../index.html">
+	  <i data-ic="home">
+	  </i>
+	  <span>
+	   Início
+	  </span>
+	 </a>
+	</div>
+   </nav>
+  </aside>
+  <a aria-label="Fechar menu-lateral" class="gaveta-fundo" href="#fechar" tabindex="-1">
+  </a>
+  <aside class="barra-lateral">
+   <div id="topo-da-pagina">
+	<h1>
+	 Aulas de JavaScript
+	</h1>
+	<img alt="Logo do JavaScript" src="../../Imagens/js.png"/>
+	<a href="../Js.html">
+	 Todas as aulas
+	</a>
+   </div>
+   <nav aria-label="Aulas de JavaScript" id="navegacao-aulas">
+	<a class="link-navegacao-aula" href="../Js.html">
+	 <i class="icone-navegacao-aula" data-ic="library">
+	 </i>
+	 <span>
+	  Todas as aulas
+	 </span>
+	</a>
+	<a aria-current="page" class="link-navegacao-aula" href="onde-o-codigo-fica.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Onde o código fica
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="primeiros-comandos.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Primeiros comandos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="tipos-de-valores.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Tipos de valores
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="juntando-textos.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Juntando textos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="funcao-com-calculo.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Função com cálculo
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="arrow-functions.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Arrow functions
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="escutando-um-clique.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Escutando um clique
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="alterando-a-pagina.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Alterando a página
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="outros-eventos-comuns.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Outros eventos comuns
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="varias-possibilidades.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Várias possibilidades
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="operadores-de-comparacao.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Operadores de comparação
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="combinando-condicoes.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Combinando condições
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="arrays.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Arrays
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="objetos.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Objetos
+	 </span>
+	</a>
+	<a class="link-navegacao-aula" href="lista-de-objetos.html">
+	 <i class="icone-navegacao-aula" data-ic="book">
+	 </i>
+	 <span>
+	  Lista de objetos
+	 </span>
+	</a>
+   </nav>
+  </aside>
+  <div class="conteudo-principal">
+   <conteudo-principal>
+	<nav aria-label="Caminho" class="caminho-navegacao-aula">
+	 <a href="../Js.html">
+	  JavaScript · Aulas
+	 </a>
+	 <span>
+	  /
+	 </span>
+	 <span aria-current="page">
+	  Onde o código fica
+	 </span>
+	</nav>
+	<header class="cabecalho-aula">
+	 <p class="identificacao-aula">
+	  O que é JavaScript?
+	 </p>
+	 <h2>
+	  Onde o código fica
+	 </h2>
+	</header>
+	<p>
+	 JavaScript é a linguagem de programação da web. O HTML monta a estrutura e o CSS cuida da aparência, mas nenhum dos dois toma decisões: quem faz isso é o JavaScript. Ele lê dados, compara valores, repete tarefas e reage ao que o usuário faz, secao-como-funciona clicar, digitar ou enviar um formulário.
+	</p>
+	<p>
+	 É por causa dele que um menu-lateral abre e fecha, um carrinho soma os produtos, um formulário avisa que o e-mail está errado e um jogo responde ao teclado. Sem JavaScript, uma página é só um cartaz: bonito, mas parado.
+	</p>
+	<p>
+	 Hoje a linguagem também roda fora do navegador, em servidores, aplicativos e até em robôs, o que a torna uma das mais usadas do mundo. E o melhor: para começar, você só precisa de um navegador e de um editor de texto.
+	</p>
+	<article class="pagina-aula conteudo-didatico-aula">
+	 <h2>
+	  Onde o código fica
+	 </h2>
+	 <p>
+	  Existem duas formas de usar JavaScript em uma página. A primeira é escrever direto no HTML, dentro da tag
+	  <code>
+	   &lt;script&gt;
+	  </code>
+	  :
+	 </p>
+	 <pre><code>&lt;script&gt;
+				alert("Olá, mundo!");
+&lt;/script&gt;</code></pre>
+	 <p>
+	  A segunda, e mais organizada, é criar um arquivo separado com a extensão
+	  <code>
+	   .js
+	  </code>
+	  e chamá-lo na página:
+	 </p>
+	 <pre><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></pre>
+	</article>
+	<nav aria-label="Navegar entre aulas" class="paginacao-aulas">
+	 <a class="botao-navegacao-aulas anterior" href="../Js.html">
+	  <i data-ic="arrowLeft">
+	  </i>
+	  <span>
+	   <small>
+		Voltar
+	   </small>
+	   Todas as aulas
+	  </span>
+	 </a>
+	 <a class="botao-navegacao-aulas proxima" href="primeiros-comandos.html">
+	  <span>
+	   <small>
+		Próxima pagina-aula
+	   </small>
+	   Primeiros comandos
+	  </span>
+	  <i data-ic="arrowRight">
+	  </i>
+	 </a>
+	</nav>
+   </conteudo-principal>
+   <footer class="rodape">
+	<div class="rodape-in">
+	 <a class="rodape-marca" href="../../index.html">
+	  CODE LEARN
+	 </a>
+	 <p class="rodape-lema">
+	  Feito por dois devs, para quem está começando
+	 </p>
+	 <div class="creditos">
+	  <a aria-label="GitHub de Kaleb, Flawersz" class="credito credito-github credito-kaleb" href="https://github.com/Flawersz" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Flawersz
+	   </span>
+	  </a>
+	  <a aria-label="GitHub de Sol4on" class="credito credito-github credito-sol4on" href="https://github.com/Solionkyoyt-pixel" rel="noopener noreferrer" target="_blank">
+	   <i aria-hidden="true" data-ic="github">
+	   </i>
+	   <span>
+		Sol4on
+	   </span>
+	  </a>
+	 </div>
+	 <p class="rodape-copy">
+	  © 2026 Code Learn
+	 </p>
+	</div>
+   </footer>
+  </div>
+ </body>
+</html>

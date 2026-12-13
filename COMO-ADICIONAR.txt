@@ -1,0 +1,117 @@
+CODE LEARN | GUIA DE ALTERAÇÕES FUTURAS
+===================================
+
+ESTRUTURA PRINCIPAL
+-------------------
+index.html                 Página inicial e cards das trilhas.
+Inicial.css                Estilos da página inicial.
+css/comum.css              Fontes, ícones, menu-lateral sanduíche e rodapé.
+Paginas-css/pagina.css     Estilos compartilhados das trilhas e aulas.
+Paginas/Html.html          Catálogo de aulas de HTML.
+Paginas/Centro-css.html    Catálogo de aulas de CSS.
+Paginas/Js.html            Catálogo de aulas de JavaScript.
+Paginas/Html-aulas/        Uma página HTML independente para cada pagina-aula de HTML.
+Paginas/CSS-aulas/         Uma página independente para cada pagina-aula de CSS.
+Paginas/JavaScript-aulas/  Uma página independente para cada pagina-aula de JavaScript.
+Paginas/_modelos/pagina-aula.html  Modelo de página individual de pagina-aula.
+js/icones.js               Biblioteca de ícones SVG.
+Imagens/                   Imagens e fundos.
+fontes/                    Fontes utilizadas no projeto.
+sitemap.xml                Endereços das páginas para mecanismos de busca.
+
+
+PADRÃO DE NOMES PARA CLASSES E IDS
+---------------------------------
+Use nomes que expliquem a função do elemento, em português, com palavras separadas por hífen.
+
+Exemplos utilizados no projeto:
+- .barra-navegacao-principal: cabeçalho e navegação principal.
+- #menu-lateral e .gaveta: menu lateral de navegação.
+- #navegacao-aulas: lista-conteudo-aula de links das aulas.
+- .conteudo-principal: área principal da página.
+- .card-linguagem: card de uma linguagem na página inicial.
+- .card-aula: card de uma pagina-aula dentro de um catálogo.
+- .conteudo-didatico-aula: conteúdo didático de uma pagina-aula.
+- #secao-trilhas: área que apresenta as trilhas disponíveis.
+
+Regras para novos nomes:
+1. Prefira nomes que descrevam a função, não a aparência. Use .botao-enviar em vez de .azul.
+2. Use nomes específicos. Evite .card, .texto, .linha, .box ou #item quando houver um nome mais claro.
+3. Use classes para elementos que se repetem e IDs para um elemento único ou um destino de link.
+4. Mantenha o mesmo nome no HTML e no CSS. Ao renomear uma classe ou ID, procure todas as ocorrências no projeto, inclusive seletores CSS, links com # e chamadas JavaScript.
+5. Use letras minúsculas, sem espaços e sem acentos; separe palavras com hífen.
+6. Não use nomes de pessoas como ID de elementos de layout. Para links pessoais, descreva a finalidade, como #link-github-davi-augusto.
+
+COMO O CONTEÚDO ESTÁ ORGANIZADO
+------------------------------
+Cada página de linguagem é um catálogo. Os assuntos aparecem secao-como-funciona seções, e cada pagina-aula é um card-linguagem independente.
+Ao clicar em um card-linguagem, o visitante abre uma página própria para aquela pagina-aula. Dentro da página, os ensinamentos podem ser organizados em parágrafos, subtítulos, listas, dicas e exemplos de código.
+As aulas não usam abas, botões de rádio ou JavaScript para trocar conteúdo. A navegação entre aulas é feita por links entre páginas.
+
+COMO ADICIONAR UMA AULA
+-----------------------
+1. Abra o catálogo da linguagem correspondente em Paginas/.
+2. Localize a seção do assunto em que a pagina-aula deve aparecer.
+3. Copie um card-linguagem existente dentro de grade-cards-aulas.
+4. Altere o título, o secao-resumo-final e o endereço href do card-linguagem.
+5. Crie um arquivo HTML para a pagina-aula dentro da pasta de aulas da linguagem.
+6. Use Paginas/_modelos/pagina-aula.html secao-como-funciona base.
+7. Ajuste os caminhos dos arquivos, o tema, o nome da linguagem, o assunto, o título e o conteúdo.
+8. Adicione explicações e ensinamentos usando h2/h3, p, ul class="lista-conteudo-aula", div class="dica" e pre/code.
+9. Atualize os links de pagina-aula anterior e próxima pagina-aula, quando existirem.
+10. Acrescente a URL da nova pagina-aula ao sitemap.xml.
+
+COMO ORGANIZAR O CONTEÚDO DENTRO DE UMA AULA
+--------------------------------------------
+- Use um título principal para o nome da pagina-aula.
+- Divida os ensinamentos em subtítulos para separar os conceitos.
+- Use parágrafos para explicar cada conceito.
+- Use listas para etapas, características ou comparações.
+- Use pre/code para exemplos de código.
+- Use div class="dica" para destacar observações importantes.
+- Não coloque várias aulas na mesma página: cada card-linguagem deve apontar para um arquivo HTML próprio.
+
+COMO ADICIONAR UMA NOVA LINGUAGEM
+---------------------------------
+1. Crie um catálogo em Paginas/ copiando a estrutura de um catálogo existente.
+2. Crie uma pasta Paginas/NOME-aulas/ para as páginas individuais.
+3. Defina as cores da linguagem em Paginas-css/pagina.css com body[data-tema="nome"].
+4. Use --cor e --fundo secao-como-funciona variáveis principais do tema.
+5. Adicione um card-linguagem para a nova linguagem em index.html.
+6. Inclua a nova linguagem nos menus de navegação relevantes.
+7. Adicione o catálogo e as páginas de pagina-aula ao sitemap.xml.
+
+CAMINHOS DOS ARQUIVOS
+---------------------
+Nas páginas de catálogo, os estilos ficam em ../css/comum.css e ../Paginas-css/pagina.css.
+Nas páginas dentro de Paginas/NOME-aulas/, os estilos ficam em ../../css/comum.css e ../../Paginas-css/pagina.css.
+Nas páginas dentro de Paginas/NOME-aulas/, imagens e ícones ficam em ../../Imagens/ e ../../js/icones.js.
+
+ÍCONES
+------
+Use <i data-ic="nome"></i>. Os nomes disponíveis estão no objeto ICONES de js/icones.js. Para criar um ícone, adicione um novo nome e o respectivo SVG ao objeto.
+
+ESTILOS VISUAIS
+---------------
+Os estilos compartilhados das páginas de trilha e das aulas ficam em Paginas-css/pagina.css.
+Os estilos compartilhados do cabeçalho, gaveta mobile, ícones e rodapé ficam em css/comum.css.
+Os estilos da página inicial ficam em Inicial.css.
+
+CUIDADOS AO EDITAR
+------------------
+- Mantenha nomes de arquivos e caminhos relativos consistentes.
+- Teste o catálogo e as páginas individuais em celular e computador.
+- Verifique se todos os links de cards, menus e navegação anterior/próxima funcionam.
+- Ao criar ou remover páginas, atualize sitemap.xml.
+- Evite duplicar regras CSS: reutilize as classes existentes sempre que possível.
+- O conteúdo deve continuar funcionando sem JavaScript; js/icones.js serve apenas para desenhar os ícones.
+
+
+PADRAO DE ORGANIZACAO DO CODIGO
+
+- A indentacao dos arquivos HTML, CSS e JavaScript utiliza TAB.
+- Mantenha nomes de classes, IDs e variaveis descritivos e consistentes.
+- Adicione comentarios somente quando uma decisao ou trecho nao for obvio.
+- Evite comentarios que apenas repetem o nome de uma propriedade ou elemento.
+- Ao alterar estilos compartilhados, confira as paginas inicial, de linguagem e de aula.
+- Preserve os caminhos relativos dos arquivos ao criar novas paginas.

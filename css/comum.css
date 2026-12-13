@@ -1,0 +1,290 @@
+@font-face {
+	font-family: Etno;
+	src: url("../fontes/Ethnocentric-Regular.otf");
+	font-display: swap;
+}
+@font-face {
+	font-family: Eva;
+	src: url("../fontes/evangelion.otf");
+	font-display: swap;
+}
+@font-face {
+	font-family: Doki;
+	src: url("../fontes/Doki.ttf");
+	font-display: swap;
+}
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+.ic {
+	width: 1.2em;
+	height: 1.2em;
+	flex-shrink: 0;
+	vertical-align: -0.22em;
+}
+i[data-ic] {
+	display: inline-flex;
+	font-style: normal;
+	line-height: 1;
+}
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+.botao-menu-lateral {
+	display: none;
+	width: 44px;
+	height: 44px;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 5px;
+	padding: 0;
+	background: transparent;
+	border: 1px solid var(--borda, #342a5c);
+	border-radius: 10px;
+	cursor: pointer;
+	flex-shrink: 0;
+	text-decoration: none;
+	-webkit-tap-highlight-color: transparent;
+}
+.botao-menu-lateral span {
+	display: block;
+	width: 22px;
+	height: 2.5px;
+	background: var(--texto, #e6e0f7);
+	border-radius: 3px;
+	transition: transform 0.3s ease, opacity 0.2s ease;
+}
+.botao-menu-lateral:hover, .botao-menu-lateral:focus-visible {
+	background: color-mix(in srgb, var(--cor, #8b6cf0) 22%, transparent);
+	outline: none;
+}
+.gaveta-fundo {
+	display: block;
+	position: fixed;
+	inset: 0;
+	z-index: 2000;
+	background: rgba(0, 0, 0, 0.62);
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s;
+}
+.gaveta {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 2001;
+	width: min(88vw, 350px);
+	display: flex;
+	flex-direction: column;
+	background: color-mix(in srgb, var(--fundo, #130f24) 88%, #000);
+	border-left: 1px solid var(--borda, #342a5c);
+	box-shadow: -12px 0 40px rgba(0, 0, 0, 0.5);
+	color: var(--texto, #e6e0f7);
+	transform: translateX(104%);
+	visibility: hidden;
+	transition: transform 0.35s ease, visibility 0.35s;
+}
+.gaveta:target {
+	transform: translateX(0);
+	visibility: visible;
+}
+.gaveta:target ~ .gaveta-fundo {
+	opacity: 1;
+	visibility: visible;
+}
+body:has(.gaveta:target) {
+	overflow: hidden;
+}
+.gaveta-topo {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 16px;
+	border-bottom: 1px solid var(--borda, #342a5c);
+	background: color-mix(in srgb, var(--cor, #8b6cf0) 12%, transparent);
+}
+.gaveta-topo img {
+	width: 34px;
+	height: 34px;
+	object-fit: contain;
+}
+.gaveta-topo strong {
+	flex: 1;
+	min-width: 0;
+	font-family: Etno, sans-serif;
+	font-size: 14px;
+	font-weight: normal;
+	color: var(--titulo, #fff);
+	overflow-wrap: anywhere;
+}
+.gaveta-fechar {
+	text-decoration: none;
+	width: 40px;
+	height: 40px;
+	display: grid;
+	place-items: center;
+	background: transparent;
+	border: 1px solid var(--borda, #342a5c);
+	border-radius: 10px;
+	color: inherit;
+}
+.gaveta-fechar .ic {
+	width: 20px;
+	height: 20px;
+}
+.gaveta-fechar:hover, .gaveta-fechar:focus-visible {
+	background: color-mix(in srgb, var(--cor, #8b6cf0) 25%, transparent);
+	outline: none;
+}
+.gaveta-nav {
+	flex: 1;
+	overflow-y: auto;
+	padding: 8px 12px 28px;
+	overscroll-behavior: contain;
+}
+.gaveta-grupo {
+	margin-top: 16px;
+}
+.gaveta-rotulo {
+	padding: 0 10px 6px;
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: var(--cor, #b9a2ff);
+}
+.gaveta-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	color: var(--texto, #e6e0f7);
+	text-decoration: none;
+	border: 1px solid transparent;
+	border-radius: 10px;
+	transition: background 0.2s ease, border-color 0.2s ease;
+}
+.gaveta-item {
+	padding: 12px 10px;
+	font-size: 16px;
+}
+.gaveta-item .ic {
+	width: 22px;
+	height: 22px;
+	color: var(--icone, var(--cor, #b9a2ff));
+}
+.gaveta-item:hover, .gaveta-item:focus-visible {
+	background: color-mix(in srgb, var(--cor, #8b6cf0) 20%, transparent);
+	border-color: var(--borda, #342a5c);
+	outline: none;
+}
+.rodape {
+	display: block;
+	padding: 38px 20px 22px;
+	text-align: center;
+	background: linear-gradient(to bottom, var(--rodape-1, #130f24), var(--rodape-2, #2a1a63));
+	border-top: 1px solid var(--borda, #342a5c);
+	color: var(--texto, #e6e0f7);
+}
+.rodape-marca {
+	font-family: Etno, sans-serif;
+	font-size: 22px;
+	color: #9a9a9a;
+	text-decoration: none;
+	transition: color 0.3s ease;
+}
+.rodape-marca:hover {
+	color: #fff;
+}
+.rodape-lema {
+	margin: 10px 0 26px;
+	font-size: 14px;
+	opacity: 0.7;
+}
+.creditos {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+}
+.credito-github {
+	width: 250px;
+	min-height: 76px;
+	max-width: 100%;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	padding: 18px 22px;
+	border: 1px solid color-mix(in srgb, var(--cor, #8b6cf0) 55%, transparent);
+	border-left: 4px solid var(--cor, #8b6cf0);
+	border-radius: 12px;
+	background: color-mix(in srgb, var(--cor, #8b6cf0) 9%, var(--fundo, #130f24));
+	color: var(--texto, #fff);
+	font-family: Etno, sans-serif;
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-decoration: none;
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.credito-github:hover, .credito-github:focus-visible {
+	transform: translateY(-3px);
+	box-shadow: 0 0 22px color-mix(in srgb, var(--cor, #8b6cf0) 35%, transparent);
+	outline: none;
+}
+.credito-github .ic {
+	width: 22px;
+	height: 22px;
+	flex: 0 0 auto;
+}
+.credito-sol4on {
+	--cor: #e88ab9;
+	border-color: color-mix(in srgb, #e88ab9 60%, transparent);
+	border-left-color: #e88ab9;
+	background: color-mix(in srgb, #e88ab9 10%, var(--fundo, #130f24));
+}
+.credito-sol4on:hover, .credito-sol4on:focus-visible {
+	box-shadow: 0 0 22px color-mix(in srgb, #e88ab9 35%, transparent);
+}
+.rodape-copy {
+	margin-top: 24px;
+	font-size: 12px;
+	opacity: 0.5;
+}
+@keyframes brilho {
+	0%, 100% {
+		transform: scale(0.8) rotate(0);
+		opacity: 0.45;
+	}
+	50% {
+		transform: scale(1.15) rotate(12deg);
+		opacity: 1;
+	}
+}
+@media (max-width: 700px) {
+	.creditos-x {
+		display: none;
+	}
+	.credito {
+		width: 100%;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
